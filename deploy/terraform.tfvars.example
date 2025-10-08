@@ -1,0 +1,26 @@
+# Terraform Variables for DevMetrics Dashboard AWS Deployment
+# Copy this file to terraform.tfvars and update with your values
+
+# AWS Configuration
+aws_region = "us-east-1"  # Change to your preferred region
+
+# EC2 Configuration
+instance_type = "t3.micro"  # t3.micro (free tier), t3.small (recommended), t3.medium (high traffic)
+key_name = "your-aws-key-pair-name"  # Replace with your AWS key pair name
+
+# Domain Configuration (optional)
+domain_name = "devmetrics.yourdomain.com"  # Replace with your domain or leave empty
+
+# Example configurations for different environments:
+
+# Development/Demo
+# instance_type = "t3.micro"
+# aws_region = "us-east-1"
+
+# Production
+# instance_type = "t3.small"
+# aws_region = "us-west-2"
+
+# High Traffic
+# instance_type = "t3.medium"
+# aws_region = "us-east-1"
